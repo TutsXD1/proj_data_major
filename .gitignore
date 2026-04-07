@@ -1,0 +1,9 @@
+# Dados brutos e pesados
+data/
+*.zip
+*.csv
+
+# Pastas de sistema e Python
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
